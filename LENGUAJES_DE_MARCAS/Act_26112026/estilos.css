@@ -1,0 +1,149 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 600px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    background-color: #ffc6d6;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #222;
+}
+
+
+/* TÍTULO PRINCIPAL */
+
+h1 {
+    color: #399b4a;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 19px;
+    font-weight: normal;
+    text-align: center;
+    margin: 5px 0 12px 0;
+    line-height: 1.5;
+}
+
+
+/* INTRODUCCIÓN */
+
+header p {
+    text-align: justify;
+    text-indent: 20px;
+    line-height: 1.5;
+    margin: 0 0 12px 0;
+}
+
+header a {
+    color: #2878a9;
+    text-decoration: none;
+}
+
+
+/* MENÚ */
+
+nav {
+    width: 85%;
+    margin: 12px auto 10px auto;
+    padding: 10px;
+    background-color: white;
+    border-radius: 11px;
+    text-align: center;
+}
+
+nav a {
+    color: #2878a9;
+    font-size: 14px;
+    text-decoration: none;
+    margin: 0 9px;
+}
+
+
+/* APARTADOS */
+
+section {
+    background-color: #e49bb1;
+    border: 5px solid #b43d62;
+    margin-top: 11px;
+    padding: 6px;
+    overflow: hidden;
+}
+
+
+/* TÍTULOS DE LOS APARTADOS */
+
+h2 {
+    background-color: #c45e7d;
+    color: white;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin: -6px -6px 9px -6px;
+    padding: 6px;
+}
+
+
+/* DISTRIBUCIÓN */
+
+.contenido {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+
+/* TEXTO */
+
+.texto {
+    flex: 1;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.texto p {
+    text-indent: 18px;
+    margin: 10px 0 14px 0;
+}
+
+
+/* IMÁGENES */
+
+.contenido img {
+    width: 150px;
+    height: auto;
+    border: 2px solid white;
+    display: block;
+}
+
+.contenido a {
+    flex-shrink: 0;
+}
+
+
+/* FLECHAS */
+
+.volver {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    text-align: center;
+    font-size: 20px;
+    color: #2785bd;
+    background-color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    margin-top: 4px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-decoration: overline;
+    text-align: right;
+    font-size: 10px;
+    margin-top: 12px;
+}
