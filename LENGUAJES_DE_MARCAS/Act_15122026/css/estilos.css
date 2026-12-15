@@ -1,0 +1,286 @@
+/* Elementos estructurales HTML5 */
+article, section, aside, nav, header, footer, figure, figcaption, main {
+  display: block;
+}
+
+html { background-color: #FFFFFF; }
+
+body {
+  margin: 0;
+  padding: 20px 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: Verdana, Arial, sans-serif;
+  background: -webkit-linear-gradient(top, rgb(227,76,38) 0%, rgba(240,101,41,0) 90%) no-repeat;
+  background: -moz-linear-gradient(top, rgb(227,76,38) 0%, rgba(240,101,41,0) 90%) no-repeat;
+  background: linear-gradient(to bottom, rgb(227,76,38) 0%, rgba(240,101,41,0) 90%) no-repeat;
+}
+
+/* Contenedor principal */
+#page {
+  width: 960px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  -moz-border-radius: 20px;
+  -webkit-border-radius: 20px;
+  border-radius: 20px;
+  -moz-box-shadow: 10px 10px 10px gray;
+  -webkit-box-shadow: 10px 10px 10px gray;
+  box-shadow: 10px 10px 10px gray;
+}
+
+/* Ejercicio 1: el logo pasa del CSS al HTML */
+#page > header {
+  height: 80px;
+  border-bottom: 6px solid #000000;
+  border-radius: 20px 20px 0 0;
+  background: -webkit-linear-gradient(top, #0170B9, #27AADE);
+  background: -moz-linear-gradient(top, #0170B9, #27AADE);
+  background: linear-gradient(to bottom, #0170B9, #27AADE);
+}
+
+#page > header h1 {
+  position: relative;
+  height: 80px;
+  margin: 0;
+  padding-left: 105px;
+  line-height: 80px;
+  font: bold 32px/80px "Courier New", monospace;
+  color: #FFFFFF;
+  text-shadow: 2px 2px 2px gray;
+}
+
+#page > header h1 img {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  height: 50px;
+}
+
+/* Barra de navegación y menú desplegable */
+#page > nav {
+  height: 150px;
+  background: -webkit-linear-gradient(top, rgb(213,186,50), rgb(255,218,62));
+  background: -moz-linear-gradient(top, rgb(213,186,50), rgb(255,218,62));
+  background: linear-gradient(to bottom, rgb(213,186,50), rgb(255,218,62));
+  position: relative;
+  z-index: 10;
+}
+
+#page > nav > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+}
+
+#page > nav > ul > li {
+  position: relative;
+  padding-top: 22px;
+}
+
+#page > nav a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  font: 20px "Courier New", monospace;
+  color: #FFFFFF;
+  text-shadow: 0 0 5px #FFFFFF;
+  transition: text-shadow 0.5s;
+  -webkit-transition: text-shadow 0.5s;
+  -moz-transition: text-shadow 0.5s;
+  -o-transition: text-shadow 0.5s;
+}
+
+#page > nav a:hover {
+  color: #FFFFFF;
+  text-shadow: 2px 2px 0 #FF0000;
+}
+
+#page > nav > ul > li:first-child > a {
+  color: rgba(255,255,255,0.45);
+}
+
+#page > nav a img {
+  display: block;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 18px;
+  background: #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 2px 2px 5px gray;
+}
+
+/* Ejercicio 4: menú desplegable */
+#page > nav li ul {
+  display: none;
+  position: absolute;
+  top: 112px;
+  left: 50%;
+  margin: 0;
+  padding: 0;
+  width: 130px;
+  list-style: none;
+  transform: translateX(-50%);
+  -webkit-transform: translateX(-50%);
+  z-index: 20;
+}
+
+#page > nav li:hover ul {
+  display: block;
+}
+
+#page > nav li ul li {
+  position: relative;
+  padding: 0;
+  background-color: #e34c26;
+}
+
+#page > nav li ul li:nth-child(odd) {
+  background-color: #f06529;
+}
+
+#page > nav li ul li:hover {
+  background-color: #ff7e42;
+}
+
+#page > nav li ul li:first-child {
+  border-radius: 3px 3px 0 0;
+}
+
+#page > nav li ul li:last-child {
+  border-radius: 0 0 3px 3px;
+}
+
+#page > nav li ul li:first-child:before {
+  content: '';
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  border: 5px solid transparent;
+  border-bottom-color: #e34c26;
+  left: 50%;
+  top: -10px;
+  margin-left: -5px;
+}
+
+#page > nav li ul li a {
+  padding: 12px;
+  color: #FFFFFF;
+  text-decoration: none;
+  display: block;
+  font-size: 16px;
+  text-shadow: none;
+}
+
+/* Contenidos principales */
+main {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 10px 20px;
+  background-color: #FFFFFF;
+}
+
+/* Ejercicio 2: móviles, chinchetas y transformaciones */
+main article {
+  box-sizing: border-box;
+  position: relative;
+  width: 310px;
+  margin: 30px 5px 0;
+  padding: 15px 0 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  background: #FFFFFF;
+  border-style: solid;
+  border-width: 70px 25px 85px 25px;
+  -webkit-border-image: url("../imgs/movil.png") 70 25 85 25 fill stretch;
+  -moz-border-image: url("../imgs/movil.png") 70 25 85 25 fill stretch;
+  -o-border-image: url("../imgs/movil.png") 70 25 85 25 fill stretch;
+  border-image: url("../imgs/movil.png") 70 25 85 25 fill stretch;
+}
+
+main article header {
+  position: relative;
+}
+
+main article img {
+  display: block;
+  width: 100%;
+}
+
+main article h2 {
+  margin: 20px 0 12px;
+  font: bold 15px Verdana, sans-serif;
+  letter-spacing: 8px;
+  text-shadow: 2px 2px 2px gray;
+}
+
+main article p { margin: 0 10px; }
+
+.chincheta {
+  position: absolute;
+  width: 35px;
+  height: 49px;
+  top: -91px;
+  background-image: url("../imgs/chincheta.png");
+  background-repeat: no-repeat;
+  z-index: 5;
+}
+
+main article:nth-of-type(1) .chincheta { left: 199px; }
+main article:nth-of-type(2) .chincheta { left: 120px; }
+main article:nth-of-type(3) .chincheta { left: 30px; }
+
+main article:nth-of-type(1) {
+  transform: rotate(-2deg);
+  -webkit-transform: rotate(-2deg);
+  -moz-transform: rotate(-2deg);
+  -o-transform: rotate(-2deg);
+  -ms-transform: rotate(-2deg);
+}
+
+main article:nth-of-type(3) {
+  transform: rotate(2deg);
+  -webkit-transform: rotate(2deg);
+  -moz-transform: rotate(2deg);
+  -o-transform: rotate(2deg);
+  -ms-transform: rotate(2deg);
+}
+
+/* Degradado radial del logo JavaScript */
+img[src$="javascript.png"] {
+  background: -webkit-radial-gradient(circle, #ffffff 0%, #cecece 200%);
+  background: -moz-radial-gradient(circle, #ffffff 0%, #cecece 200%);
+  background: radial-gradient(circle, #ffffff 0%, #cecece 200%);
+}
+
+/* Pie */
+#page > footer {
+  padding: 12px 0 14px;
+  text-align: center;
+  color: #FFFFFF;
+  border-top: 6px solid #000000;
+  border-radius: 0 0 20px 20px;
+  background: -webkit-linear-gradient(bottom, #0170B9, #27AADE);
+  background: -moz-linear-gradient(bottom, #0170B9, #27AADE);
+  background: linear-gradient(to bottom, #0170B9, #27AADE);
+}
+
+footer small {
+  display: block;
+  font: 11px "Times New Roman", serif;
+}
+
+footer address {
+  font: italic 11px "Times New Roman", serif;
+}
+
+footer address a { color: #FFFFFF; }
+
+/* Ajuste sencillo para pantallas más estrechas */
+@media (max-width: 980px) {
+  #page { width: 96%; }
+  main { flex-wrap: wrap; justify-content: center; }
+}
