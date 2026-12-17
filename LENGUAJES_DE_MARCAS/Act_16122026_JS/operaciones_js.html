@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones matemáticas</title>
+</head>
+<body>
+    <h1>Operaciones con dos números</h1>
+
+    <script>
+        // Pedimos los dos números al usuario
+        const numero1 = Number(prompt("Introduce el primer número:"));
+        const numero2 = Number(prompt("Introduce el segundo número:"));
+
+        // Comprobamos que los datos introducidos sean números
+        if (Number.isNaN(numero1) || Number.isNaN(numero2)) {
+            alert("Error: debes introducir dos números válidos.");
+        } else {
+            // Calculamos y mostramos las cuatro operaciones
+            alert("La suma es: " + (numero1 + numero2));
+            alert("La resta es: " + (numero1 - numero2));
+            alert("La multiplicación es: " + (numero1 * numero2));
+
+            if (numero2 === 0) {
+                alert("La división no se puede realizar porque no se puede dividir entre cero.");
+            } else {
+                alert("La división es: " + (numero1 / numero2));
+            }
+        }
+    </script>
+</body>
+</html>
